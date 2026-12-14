@@ -139,7 +139,15 @@ export default function App() {
     <Header />
     <main id="main">
       <section id="about" className="site-container about-section" aria-labelledby="intro-title">
-        <div className="introduction"><h1 id="intro-title">Software<br />Engineer</h1><p className="intro-copy">{portfolio.intro}</p><SocialLinks /></div>
+        <div className="introduction">
+          <h1 id="intro-title">Software<br />Engineer</h1>
+          <p className="intro-copy">{portfolio.intro}</p>
+          <div className="skills-summary">
+            <p className="skills-label">Skills</p>
+            <ul className="skills-list" aria-label="Technical skills">{portfolio.skills.map(skill => <li key={skill}>{skill}</li>)}</ul>
+          </div>
+          <SocialLinks />
+        </div>
       </section>
       <Experience />
       <Projects />

@@ -2,6 +2,7 @@
 export const portfolio = {
   "name": "Varvara Folimonova",
   "role": "Software Engineer",
+  "skills": ["Python", "C++", "React", "TypeScript", "Django", "Express.js", "PostgreSQL", "Elasticsearch"],
   "intro": "Hi, I'm Varvara! I'm a software engineer and recent Computer Science graduate from the University of Florida. My path into tech started in a different field: I earned my first degree in chemistry and spent two years conducting biomedical research at the National Cancer Institute before discovering my interest in software development. Since then, I've gained experience building full-stack applications, working with backend systems, and exploring machine learning. I enjoy solving challenging problems, learning new technologies, and building things that are genuinely useful. Outside of coding, you can usually find me painting, making ceramics, or reading a good book.",
   "resume": "Folimonova_Resume.pdf",
   "links": [
@@ -59,7 +60,7 @@ export const portfolio = {
   "projects": [
     {
       "name": "MuFu",
-      "subtitle": "A deep learning model for molecular property prediction, built from scratch alongside a great team for my senior project.",
+      "subtitle": "My senior project: Built a deep learning model from scratch with a team to predict molecular properties.",
       "preview": "mufu",
       "dates": "SEP 2026 – NOV 2026",
       "description": "",
@@ -82,9 +83,9 @@ export const portfolio = {
     },
     {
       "name": "Recipe Recommender",
-      "subtitle": "A recipe recommendation web app powered by NLP and machine learning, tailored to ingredients and cuisine preferences.",
+      "subtitle": "Personalized recipe recommendation web app based on ingredients and cuisine preferences.",
       "preview": "recipes",
-      "dates": "DEC 2024 · JAN – APR 2026",
+      "dates": "DEC 2024, JAN – APR 2026",
       "description": "",
       "accomplishments": [
         "Built recommendations over 596 scraped recipes stored in PostgreSQL, using spaCy to normalize ingredients.",
@@ -103,7 +104,8 @@ export const portfolio = {
         "HTML",
         "CSS"
       ],
-      "url": "https://github.com/var-foli/RecipeRecommender"
+      "url": "https://github.com/var-foli/RecipeRecommender",
+      "liveUrl": "https://reciperecommender.vercel.app/"
     },
     {
       "name": "WAD Archive Filesystem",
